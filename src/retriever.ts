@@ -128,7 +128,7 @@ export class MindRetriever extends BaseRetriever {
     const apiKey = this.fields.apiKey ?? env('MIND_API_KEY');
     if (!apiKey) {
       throw new Error(
-        'MIND API key missing: pass { apiKey } to MindRetriever or set MIND_API_KEY. Create a key at https://m-i-n-d.ai/developer',
+        'MIND API key missing: pass { apiKey } to MindRetriever or set MIND_API_KEY. Create a key at https://docs.m-i-n-d.ai',
       );
     }
     const { apiKey: _a, client: _c, mode: _m, maxContextTokens: _x, includeGraph: _g, k: _k, ...rest } = this.fields;
