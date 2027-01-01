@@ -134,7 +134,7 @@ LangChain v1 agents can pass it as runtime context instead: `{ context: { mindAp
 
 ## Links
 
-- MIND developer docs and API keys: [m-i-n-d.ai/developer](https://m-i-n-d.ai/developer)
+- MIND developer docs and API keys: [docs.m-i-n-d.ai](https://docs.m-i-n-d.ai)
 - MIND for Python LangChain: [langchain-mind](https://github.com/theastraway/langchain-mind)
 - MIND MCP server, for LangChain's MCP adapters: [@astramindapp/mcp-server](https://www.npmjs.com/package/@astramindapp/mcp-server)
 - MIND for the Vercel AI SDK: [@astramindapp/ai-sdk](https://www.npmjs.com/package/@astramindapp/ai-sdk)
